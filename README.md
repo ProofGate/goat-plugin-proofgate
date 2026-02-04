@@ -155,6 +155,11 @@ const agent = createGoatAgent({
 // ProofGate validates every transaction before execution.
 ```
 
+## Related Plugins
+
+- **[@proofgate/eliza-plugin](https://www.npmjs.com/package/@proofgate/eliza-plugin)** - Transaction guardrails for ai16z Eliza framework
+- **[@proofgate/sdk](https://www.npmjs.com/package/@proofgate/sdk)** - Core TypeScript SDK for custom integrations
+
 ## Links
 
 - **Website:** [www.proofgate.xyz](https://www.proofgate.xyz)
